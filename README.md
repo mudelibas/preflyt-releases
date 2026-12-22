@@ -6,8 +6,7 @@ printing. Runs on your computer; your files are never uploaded. Free.
 
 **Download:** [graymars.studio/products/preflyt](https://graymars.studio/products/preflyt)
 
-- macOS, Apple Silicon: [Preflyt-arm64.dmg](https://github.com/mudelibas/preflyt-releases/releases/latest/download/Preflyt-arm64.dmg)
-- macOS, Intel: [Preflyt-x64.dmg](https://github.com/mudelibas/preflyt-releases/releases/latest/download/Preflyt-x64.dmg)
+- macOS 14 or later, Apple Silicon (M1 or newer): [Preflyt-arm64.dmg](https://github.com/mudelibas/preflyt-releases/releases/latest/download/Preflyt-arm64.dmg)
 - Windows: [Preflyt-Setup.exe](https://github.com/mudelibas/preflyt-releases/releases/latest/download/Preflyt-Setup.exe)
 
 The Mac app is not signed by Apple yet. The first time, right-click Preflyt in
